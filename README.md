@@ -38,7 +38,7 @@ I graduated from **ESIEE Paris** in Data Science & Artificial Intelligence, with
   </tr>
   <tr>
     <td width="50%" align="center"><a href="https://github.com/Sc4rville/soulbook"><img src="assets/lanterns.svg" alt="A project page handed to a teammate, read-only and revocable"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/ISMMO0/launchdayhackathonopenai"><img src="assets/firstlaunch.svg" alt="A business idea becomes sourced research, a launch plan and a landing page"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ISMMO0/launchdayhackathonopenai"><img src="assets/firstlaunch-agents.svg" alt="A business idea becomes sourced research, a launch plan and a landing page"></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top">The shared memory of a team, built in 48 hours at the 42 Paris × screenpipe hackathon: what screenpipe sees on your screen and your Claude Code and Codex conversations become one book per project, every line with its source. I built the sharing (pick pages, pick a teammate, text or captures, personal content never leaves) and worked on the feature architecture. With <a href="https://github.com/Sc4rville">@Sc4rville</a>, <a href="https://github.com/kabylesystem">@kabylesystem</a> and <a href="https://github.com/redjohn-sudo">@redjohn-sudo</a>.<br><sub>TypeScript · Node · screenpipe API · MCP</sub></td>
@@ -49,7 +49,7 @@ I graduated from **ESIEE Paris** in Data Science & Artificial Intelligence, with
     <th width="50%" align="center"><a href="https://github.com/ISMMO0/carbon-gap">Carbon Gap</a> <sub>🏆 Finalist · OpenAI Paris DevDay Hackathon</sub></th>
   </tr>
   <tr>
-    <td width="50%" align="center"><a href="https://github.com/ISMMO0/h-company-hackathon"><img src="assets/twincursor.svg" alt="A pink second cursor points at the right button and explains the step"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ISMMO0/h-company-hackathon"><img src="assets/twincursor-two.svg" alt="A pink second cursor points at the right button and explains the step"></a></td>
     <td width="50%" align="center"><a href="https://github.com/ISMMO0/carbon-gap"><img src="assets/carbongap.svg" alt="Declared versus observed emissions, with the gap highlighted"></a></td>
   </tr>
   <tr>
