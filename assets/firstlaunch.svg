@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Geist, Inter, system-ui, sans-serif">
+<style>
+@keyframes in{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:none}}
+@keyframes dot{0%,100%{opacity:.3}50%{opacity:1}}
+.a{animation:in .6s ease-out .2s both}.b{animation:in .6s ease-out .9s both}.c{animation:in .6s ease-out 1.6s both}.d{animation:in .6s ease-out 2.3s both}.e{animation:in .6s ease-out 3s both}
+.p1{animation:dot 1.4s ease-in-out infinite}.p2{animation:dot 1.4s ease-in-out .3s infinite}.p3{animation:dot 1.4s ease-in-out .6s infinite}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f2a24"/><stop offset="1" stop-color="#07110f"/></linearGradient></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<g class="a"><rect x="60" y="70" width="360" height="56" rx="16" fill="#173a32"/><text x="80" y="104" fill="#d6f2e8" font-size="16">"A specialty coffee shop in Paris 17e."</text></g>
+<g class="b"><text x="60" y="176" fill="#6fbfa5" font-size="13" letter-spacing="2">AGENTS</text>
+<g font-size="14" fill="#c4e6db"><circle class="p1" cx="68" cy="205" r="5" fill="#5ee0b5"/><text x="84" y="210">scout · 5 competitors</text>
+<circle class="p2" cx="68" cy="235" r="5" fill="#5ee0b5"/><text x="84" y="240">researchers · prices, reviews</text>
+<circle class="p3" cx="68" cy="265" r="5" fill="#5ee0b5"/><text x="84" y="270">strategist · planner</text></g></g>
+<g class="c"><text x="60" y="318" fill="#6fbfa5" font-size="13" letter-spacing="2">LAUNCH PLAN</text>
+<g fill="#9fdcc7"><rect x="60" y="332" width="220" height="10" rx="5"/><rect x="60" y="354" width="180" height="10" rx="5"/><rect x="60" y="376" width="200" height="10" rx="5"/></g></g>
+<g class="d"><rect x="480" y="110" width="260" height="210" rx="12" fill="#e9f5f0"/><rect x="480" y="110" width="260" height="28" rx="12" fill="#cfe6dd"/><rect x="480" y="126" width="260" height="12" fill="#cfe6dd"/>
+<circle cx="498" cy="124" r="4" fill="#e7836b"/><circle cx="512" cy="124" r="4" fill="#e8c15c"/><circle cx="526" cy="124" r="4" fill="#5ec48e"/>
+<rect x="504" y="162" width="150" height="14" rx="4" fill="#173a32"/><rect x="504" y="186" width="200" height="8" rx="4" fill="#8fb5a8"/><rect x="504" y="202" width="170" height="8" rx="4" fill="#8fb5a8"/>
+<rect x="504" y="230" width="98" height="30" rx="8" fill="#1fa37b"/><rect x="504" y="276" width="64" height="24" rx="6" fill="#cfe6dd"/><rect x="576" y="276" width="64" height="24" rx="6" fill="#cfe6dd"/><rect x="648" y="276" width="64" height="24" rx="6" fill="#cfe6dd"/></g>
+<g class="e"><text x="610" y="360" text-anchor="middle" fill="#c4e6db" font-size="14">landing page built by Codex</text></g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Geist, Inter, system-ui, sans-serif">
+<style>
+@keyframes grow{0%,10%{transform:scaleY(0)}40%,100%{transform:scaleY(1)}}
+@keyframes in{0%,45%{opacity:0;transform:translateY(8px)}55%,100%{opacity:1;transform:none}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bar{transform-box:fill-box;transform-origin:bottom;animation:grow 6s cubic-bezier(.22,.8,.24,1) infinite}.bar2{animation-delay:.3s}
+.gap{animation:in 6s ease-out infinite}
+.mer{transform-origin:200px 225px;animation:spin 24s linear infinite}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0c2230"/><stop offset="1" stop-color="#060e14"/></linearGradient>
+<pattern id="hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#ff7a59" fill-opacity=".18"/><rect width="3" height="8" fill="#ff7a59" fill-opacity=".7"/></pattern>
+<clipPath id="globe"><circle cx="200" cy="225" r="120"/></clipPath></defs>
+<rect width="800" height="450" fill="url(#bg)"/>
+<circle cx="200" cy="225" r="120" fill="#123447" stroke="#3f7d98" stroke-width="1.5"/>
+<g clip-path="url(#globe)" fill="none" stroke="#2c5e76" stroke-width="1"><ellipse cx="200" cy="225" rx="120" ry="40"/><line x1="80" y1="225" x2="320" y2="225"/><ellipse cx="200" cy="225" rx="120" ry="85"/>
+<g class="mer"><ellipse cx="200" cy="225" rx="40" ry="120"/><ellipse cx="200" cy="225" rx="85" ry="120"/></g></g>
+<g clip-path="url(#globe)"><path d="M150 160q30-20 60 0t40 30q-10 30-40 25t-50-20z" fill="#ff7a59" fill-opacity=".75"/><path d="M120 250q25-10 45 10t5 40q-30 0-45-20z" fill="#f3b955" fill-opacity=".7"/><path d="M230 260q30-5 45 20t-15 30q-30-5-30-50z" fill="#ff7a59" fill-opacity=".5"/></g>
+<text x="420" y="100" fill="#7fb3c9" font-size="13" letter-spacing="2">COAL INDIA · SCOPE 1</text>
+<line x1="420" y1="350" x2="720" y2="350" stroke="#2c5e76"/>
+<rect class="bar" x="450" y="262" width="90" height="88" rx="4" fill="#7fb3c9"/>
+<rect class="bar bar2" x="590" y="132" width="90" height="218" rx="4" fill="#ff7a59"/>
+<rect class="gap" x="590" y="132" width="90" height="130" rx="4" fill="url(#hatch)"/>
+<text x="495" y="252" text-anchor="middle" fill="#d3e9f2" font-size="15">26.7 Mt</text>
+<text x="635" y="122" text-anchor="middle" fill="#ffd3c4" font-size="15">66 Mt</text>
+<text x="495" y="376" text-anchor="middle" fill="#7fb3c9" font-size="13">declared</text>
+<text x="635" y="376" text-anchor="middle" fill="#7fb3c9" font-size="13">observed</text>
+<g class="gap"><text x="570" y="414" text-anchor="middle" fill="#ffd3c4" font-size="14">the gap, sourced and priced in €</text></g>
+</svg>

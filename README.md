@@ -34,15 +34,27 @@ I graduated from **ESIEE Paris** in Data Science & Artificial Intelligence, with
 <table width="100%">
   <tr>
     <th width="50%" align="center"><a href="https://github.com/Sc4rville/soulbook">Lanterns</a> <sub>🏆 Hackathon winner · top 2 of 30+ projects</sub></th>
-    <th width="50%" align="center"><a href="https://github.com/ISMMO0/ai-hackathon-2026-dune">DUNE</a> <sub>Antasphere × Malt AI Hackathon, Brussels</sub></th>
+    <th width="50%" align="center"><a href="https://github.com/ISMMO0/launchdayhackathonopenai">FirstLaunch</a> <sub>🏆 Finalist · OpenAI Launch Day Hackathon, Paris</sub></th>
   </tr>
   <tr>
     <td width="50%" align="center"><a href="https://github.com/Sc4rville/soulbook"><img src="assets/lanterns.svg" alt="A project page handed to a teammate, read-only and revocable"></a></td>
-    <td width="50%" align="center"><a href="https://github.com/ISMMO0/ai-hackathon-2026-dune"><img src="assets/dune.svg" alt="A short conversation becomes a researched tutor with its own voice"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ISMMO0/launchdayhackathonopenai"><img src="assets/firstlaunch.svg" alt="A business idea becomes sourced research, a launch plan and a landing page"></a></td>
   </tr>
   <tr>
     <td width="50%" valign="top">The shared memory of a team, built in 48 hours at the 42 Paris × screenpipe hackathon: what screenpipe sees on your screen and your Claude Code and Codex conversations become one book per project, every line with its source. I built the sharing (pick pages, pick a teammate, text or captures, personal content never leaves) and worked on the feature architecture. With <a href="https://github.com/Sc4rville">@Sc4rville</a>, <a href="https://github.com/kabylesystem">@kabylesystem</a> and <a href="https://github.com/redjohn-sudo">@redjohn-sudo</a>.<br><sub>TypeScript · Node · screenpipe API · MCP</sub></td>
-    <td width="50%" valign="top">An AI tutor studio: a short conversation about a learner becomes a researched, personalized tutor with its own curriculum, voice and memory of progress. I presented it to the jury (H Company, Gradium, Antasphere, Malt).<br><sub>TypeScript · H agent · Gradium voice · team of five</sub></td>
+    <td width="50%" valign="top">A launch workspace for founders: describe a business idea and a team of agents researches competitors, prices and reviews, keeps every finding tied to its source, and writes a launch plan. Codex then builds a landing page to test the idea.<br><sub>Python · FastAPI · LangGraph · OpenAI Responses API · Codex · React</sub></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center"><a href="https://github.com/ISMMO0/h-company-hackathon">Twin Cursor</a> <sub>🏆 Finalist · H Company × 42AI Computer Use Agents Hackathon</sub></th>
+    <th width="50%" align="center"><a href="https://github.com/ISMMO0/carbon-gap">Carbon Gap</a> <sub>🏆 Finalist · OpenAI Paris DevDay Hackathon</sub></th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><a href="https://github.com/ISMMO0/h-company-hackathon"><img src="assets/twincursor.svg" alt="A pink second cursor points at the right button and explains the step"></a></td>
+    <td width="50%" align="center"><a href="https://github.com/ISMMO0/carbon-gap"><img src="assets/carbongap.svg" alt="Declared versus observed emissions, with the gap highlighted"></a></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">A second cursor for your Mac, built in 2 days. Say what you want: in Guide mode it points at the exact button in any app and explains each step out loud; in Do it mode it does the clicks itself. Uses H Company Holo to plan each step and point at the right pixel, with live speech-to-text and per-app lessons that make repeated tasks faster.<br><sub>Python · Electron · H Company Holo · Gladia · Linkup · OpenAI · Aiven</sub></td>
+    <td width="50%" valign="top">The fact-checker of carbon: compares what countries and companies declare they emit with what independent data (Climate TRACE) observes, and prices the gap in euros. A GPT-5.5 analyst with function calling drives the globe while it answers, and research agents must quote every figure verbatim from its source.<br><sub>Python · OpenAI Responses API · function calling · Structured Outputs · web search</sub></td>
   </tr>
 </table>
 
