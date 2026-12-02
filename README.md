@@ -4,6 +4,8 @@
 
 ### AI Engineer | Generative AI, RAG & AI Agents
 
+🏆 **5-time hackathon winner and finalist** (OpenAI, Accel, H Company, …)
+
 ESIEE Paris - UCSD engineering graduate · Data Science & Artificial Intelligence
 
 <img src="assets/available.svg" width="760" alt="Open to full-time AI Engineering opportunities · Available now">
